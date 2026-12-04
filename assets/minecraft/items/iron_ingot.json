@@ -460,7 +460,8 @@
       { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/tables/iron_table_left" }, "threshold": 345 },
       { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/tables/iron_table_right" }, "threshold": 346 },
       { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/tables/iron_table_middle" }, "threshold": 347 },
-      { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/tables/mangrove_chair" }, "threshold": 348 }
+      { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/tables/mangrove_chair" }, "threshold": 348 },
+      { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/furniture/furniture/snowmario" }, "threshold": 349 }
     ]
   }
 }
