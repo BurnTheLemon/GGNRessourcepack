@@ -4,8 +4,26 @@
     "property": "minecraft:custom_model_data",
     "index": 0,
     "fallback": {
-      "type": "minecraft:model",
-      "model": "item/spyglass"
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "gui",
+            "ground",
+            "fixed",
+            "on_shelf"
+          ],
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/spyglass"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/spyglass_in_hand"
+      }
     },
     "entries": [
       { "model": { "type": "minecraft:model", "model": "ksepsp:item/9_0/other/spyglass/magnifying_glass" }, "threshold": 1 },
