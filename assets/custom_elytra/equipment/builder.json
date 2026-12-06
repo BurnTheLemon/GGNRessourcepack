@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "custom_elytra:builder"
+      }
+    ]
+  }
+}
