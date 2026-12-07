@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "less_armor:diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "less_armor:diamond"
+      }
+    ]
+  }
+}

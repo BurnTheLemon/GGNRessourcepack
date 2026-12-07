@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:turtle"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:turtle"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:test"
+      }
+    ]
+  }
+}

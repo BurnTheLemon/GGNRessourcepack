@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "less_armor:chainmail"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "less_armor:chainmail"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:mojang_office"
+      }
+    ]
+  }
+}

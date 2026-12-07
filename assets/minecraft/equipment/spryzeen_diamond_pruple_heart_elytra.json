@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "spryzeen:diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "spryzeen:diamond"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:purple_heart"
+      }
+    ]
+  }
+}

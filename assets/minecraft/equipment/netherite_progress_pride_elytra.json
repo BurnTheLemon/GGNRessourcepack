@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:netherite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:netherite"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:progress_pride"
+      }
+    ]
+  }
+}

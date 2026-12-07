@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "less_armor:netherite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "less_armor:netherite"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:diamond"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:snow_golem"
+      }
+    ]
+  }
+}

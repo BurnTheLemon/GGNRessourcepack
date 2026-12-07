@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "spryzeen:netherite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "spryzeen:netherite"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:valentine"
+      }
+    ]
+  }
+}

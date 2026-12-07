@@ -1,0 +1,32 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "dyeable": {
+          "color_when_undyed": -6265536
+        },
+        "texture": "less_armor:leather"
+      },
+      {
+        "texture": "less_armor:leather_overlay"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "dyeable": {
+          "color_when_undyed": -6265536
+        },
+        "texture": "less_armor:leather"
+      },
+      {
+        "texture": "less_armor:leather_overlay"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "less_armor:elytra",
+        "use_player_texture": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "less_armor:netherite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "less_armor:netherite"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:scrolls"
+      }
+    ]
+  }
+}

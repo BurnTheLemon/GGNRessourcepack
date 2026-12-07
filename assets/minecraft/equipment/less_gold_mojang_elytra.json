@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "less_armor:gold"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "less_armor:gold"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "custom_elytra:mojang"
+      }
+    ]
+  }
+}
