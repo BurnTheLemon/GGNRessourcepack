@@ -85,6 +85,88 @@
             "ascent": 8,
             "height": 8,
             "chars": ["\uE010"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/emoji/tiny_agnes.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE011"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/portalchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE012"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/otherworldchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE013"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/incomingchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE014"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/twoworldschat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE015"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/signalchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE016"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/mailchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE017"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/outgoingchat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\uE018"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:custom/rainbowfrog_strip.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\ue01a",
+                "\ue01b",
+                "\ue01c",
+                "\ue01d",
+                "\ue01e",
+                "\ue01f",
+                "\ue020",
+                "\ue021",
+                "\ue022",
+                "\ue023",
+                "\ue024",
+                "\ue025"
+            ]
+        },
+        {
+            "type": "space",
+            "advances": {
+                "\ue026": -10
+            }
         }
     ]
 }
