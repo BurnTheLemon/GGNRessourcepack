@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:autumn"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:autumn"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "minecraft:autumn"
+      }
+    ]
+  }
+}

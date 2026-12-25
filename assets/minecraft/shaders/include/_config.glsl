@@ -148,10 +148,16 @@ TEXT_EFFECT(rgb(248, 248, 176)) {
     apply_hatch(rgb(255, 255, 255), 800.0, 3.0);
 }
 
-// Hatch (#F8F8B1) - fragment effect
-TEXT_EFFECT(rgb(248, 247, 176)) {
+// Hatch (#F8F8B1) - fragmtent effect
+TEXT_EFFECT(rgb(248, 248, 177)) {
     apply_color(rgb(255, 0, 0));
     apply_hatch(rgb(255, 255, 255), 800.0, 2.0);
+}
+
+// Hatch (#F8F8B2) - fragmtent effect
+TEXT_EFFECT(rgb(248, 248, 178)) {
+    apply_color(rgb(255, 183, 0));
+    apply_hatch(rgb(255, 247, 0), 800.0, 1.0);
 }
 
 // Neon (#F8F8B4) - fragment effect
